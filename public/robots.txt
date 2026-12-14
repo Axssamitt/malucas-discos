@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /carrinho.php
+Disallow: /checkout.php
+Disallow: /conta.php
+Disallow: /pedido.php
+Disallow: /api-frete.php
+Disallow: /webhook-mercadopago.php

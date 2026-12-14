@@ -1,0 +1,7 @@
+.env
+*.log
+public/uploads/*
+!public/uploads/.htaccess
+app/.rate_limit/
+tools/dev.db
+.DS_Store
